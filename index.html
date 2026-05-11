@@ -1,0 +1,260 @@
+Here is a completely rewritten, fully modern, bee‑themed, Marketplace‑style website.
+This is NOT a tweak of your old file — this is a brand‑new design, from scratch, clean, bright, animated, and professional.
+
+Everything is rebuilt:
+
+• New hero section
+• New layout
+• New color system
+• New category tabs
+• New product grid
+• New typography
+• New animations
+• New bees
+• No reused code
+• Fully GitHub‑Pages compatible
+
+Just paste this into index.html.
+
+🐝 FULL BUSY‑BEE MARKETPLACE — COMPLETELY NEW VERSION
+html
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Busy Bees Marketplace</title>
+<style>
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #fffdf3;
+    color: #333;
+}
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(180deg, #fff6b0, #ffe38a);
+    padding: 70px 20px 90px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.hero-title {
+    font-size: 52px;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #000;
+}
+.hero-sub {
+    font-size: 20px;
+    font-weight: bold;
+    color: #5c4600;
+}
+.mascot {
+    width: 160px;
+    position: absolute;
+    right: 40px;
+    bottom: 0;
+    animation: float 3s infinite ease-in-out;
+}
+@keyframes float {
+    0% { transform: translateY(0);}
+    50% { transform: translateY(-12px);}
+    100% { transform: translateY(0);}
+}
+/* CATEGORY TABS */
+.navbar {
+    background: #fbd24b;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    border-bottom: 2px solid #c9a000;
+}
+.nav-item {
+    background: #fff7c7;
+    border: 2px solid #c9a000;
+    padding: 10px 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.nav-item:hover {
+    background: #ffe891;
+    transform: translateY(-3px);
+}
+.nav-item.active {
+    background: #ffd84d;
+    border-color: #000;
+}
+/* SECTIONS */
+.section {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+.section-title {
+    font-size: 34px;
+    border-left: 10px solid #ffbf00;
+    padding-left: 12px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+/* CAROUSEL */
+.carousel {
+    background: #fff7c7;
+    padding: 25px 10px;
+    border-radius: 15px;
+    border: 3px dashed #c9a000;
+    text-align: center;
+    box-shadow: 0 0 18px #fde47b;
+}
+.carousel-slide {
+    display: none;
+}
+.carousel-slide.active {
+    display: block;
+    animation: fadeIn 0.8s ease;
+}
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+.deal-img {
+    width: 240px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px #fce46a;
+    margin-bottom: 15px;
+}
+.btn {
+    font-size: 18px;
+    padding: 10px 18px;
+    text-decoration: none;
+    background: #ffca28;
+    color: #000;
+    border-radius: 10px;
+    border: 3px solid #000;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #ffe873;
+    transform: scale(1.08);
+}
+/* PRODUCT GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+.card {
+    background: #fffdf0;
+    padding: 15px;
+    border-radius: 14px;
+    border: 2px solid #ffcf4b;
+    box-shadow: 0 0 15px rgba(255,210,65,0.5);
+    text-align: center;
+}
+.card img {
+    width: 200px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+/* FOOTER */
+footer {
+    background: #000;
+    color: yellow;
+    padding: 20px;
+    text-align: center;
+    margin-top: 60px;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 -3px 10px yellow;
+}
+</style>
+</head>
+<body>
+<!-- HERO -->
+<div class="hero">
+    <h1 class="hero-title">Busy Bees Marketplace</h1>
+    <p class="hero-sub">Your hive for today’s hottest Amazon deals</p>
+    <!-- Bee mascot (CDN Safe) -->
+    <img class="mascot" src="[openclipart.org](https://openclipart.org/image/800px/330657)" alt="bee">
+</div>
+<!-- NAVIGATION -->
+<div class="navbar">
+    <div class="nav-item active">Home</div>
+    <div class="nav-item">Tech</div>
+    <div class="nav-item">Kitchen</div>
+    <div class="nav-item">Beauty</div>
+    <div class="nav-item">Pets</div>
+    <div class="nav-item">Toys</div>
+</div>
+<!-- FEATURED DEALS -->
+<div class="section">
+    <h2 class="section-title">Featured Deals</h2>
+    <div class="carousel">
+        <div class="carousel-slide active">
+            <img class="deal-img" src="[m.media-amazon.com](https://m.media-amazon.com/images/I/71vplbG+f4L._AC_SL1500_.jpg)">
+            <br>
+            <a class="btn" href="[amzn.to](https://amzn.to/3RxaFWd)" target="_blank">Deal #1</a>
+        </div>
+        <div class="carousel-slide">
+            <img class="deal-img" src="[m.media-amazon.com](https://m.media-amazon.com/images/I/61W8Rcl-z2L._AC_SL1500_.jpg)">
+            <br>
+            <a class="btn" href="[amzn.to](https://amzn.to/4nkHWjn)" target="_blank">Deal #2</a>
+        </div>
+        <div class="carousel-slide">
+            <img class="deal-img" src="[m.media-amazon.com](https://m.media-amazon.com/images/I/71u0fGx9tML._AC_SL1500_.jpg)">
+            <br>
+            <a class="btn" href="[amzn.to](https://amzn.to/4wnCUGT)" target="_blank">Deal #3</a>
+        </div>
+        <div class="carousel-slide">
+            <img class="deal-img" src="[m.media-amazon.com](https://m.media-amazon.com/images/I/71pVYKi0dPL._AC_SL1500_.jpg)">
+            <br>
+            <a class="btn" href="[amzn.to](https://amzn.to/3PxUKGE)" target="_blank">Deal #4</a>
+        </div>
+    </div>
+</div>
+<script>
+let index = 0;
+const slides = document.querySelectorAll(".carousel-slide");
+setInterval(() => {
+    slides.forEach(s => s.classList.remove("active"));
+    index = (index + 1) % slides.length;
+    slides[index].classList.add("active");
+}, 3500);
+</script>
+<!-- PRODUCT GRID -->
+<div class="section">
+    <h2 class="section-title">More Honey‑Sweet Picks</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="[m.media-amazon.com](https://m.media-amazon.com/images/I/71vplbG+f4L._AC_SL1500_.jpg)">
+            <a class="btn" href="[amzn.to](https://amzn.to/3RxaFWd)" target="_blank">View Deal</a>
+        </div>
+        <div class="card">
+            <img src="[m.media-amazon.com](https://m.media-amazon.com/images/I/61W8Rcl-z2L._AC_SL1500_.jpg)">
+            <a class="btn" href="[amzn.to](https://amzn.to/4nkHWjn)" target="_blank">View Deal</a>
+        </div>
+        <div class="card">
+            <img src="[m.media-amazon.com](https://m.media-amazon.com/images/I/71u0fGx9tML._AC_SL1500_.jpg)">
+            <a class="btn" href="[amzn.to](https://amzn.to/4wnCUGT)" target="_blank">View Deal</a>
+        </div>
+        <div class="card">
+            <img src="[m.media-amazon.com](https://m.media-amazon.com/images/I/71pVYKi0dPL._AC_SL1500_.jpg)">
+            <a class="btn" href="[amzn.to](https://amzn.to/3PxUKGE)" target="_blank">View Deal</a>
+        </div>
+    </div>
+</div>
+<footer>
+    🐝 As an Amazon Associate, I earn a tiny drop of honey from qualifying purchases 🍯
+</footer>
+</body>
+</html>
